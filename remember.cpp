@@ -32,6 +32,19 @@ int main(){
     reverse(v.begin(), v.end()); // {1, 8, 2, 3} reverse of a vector
     v.erase(v.begin()+0);
 
+
+
+    ******/////******  */
+
+     // IF YOU HAVE TO FIND THE INDEX OF ANY SPECIFIC ELEMENT IN A VECTOR THEN USE THIS SYNTAX
+
+     auto it = find(v.begin(),v.end(),x);
+     int idx= it-v.begin();
+
+     // i can also use the , if i know it is under the specific index 
+
+     auto it = find(v.begin(),v.begin()+k,x);
+     int idx= it-v.begin();
 //if we have to do the modulas of any integer the we have to apply th [abs(...)];
 
     //string 
@@ -265,7 +278,7 @@ int main(){
     }else{
         cout<<"no"<<endl;
     }
-
+    
 }
 
 
@@ -345,7 +358,7 @@ public:
 };
 
 
-*****VERY VERY IMPORTANT****88
+*****VERY VERY IMPORTANT****
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
