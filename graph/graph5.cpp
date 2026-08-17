@@ -7,15 +7,9 @@ void dfs(int node,vector<int> adjls[],int vis[]){
            dfs(it,adjls,vis);
         }
       }
-   }
-void dfs(int node,vector<int> adjls[],int vis[]){
-   vis[node]=1;
-   for(auto it:adjls[node]){
-      if(!vis[it]){
-         dfs(it,adjls,vis);
-      }
-   }
 }
+
+
 int numofprivences(vector<vector<int>>adj,int v){
      vector<int>adjls[v];
      for(int i=0;i<v;i++){
