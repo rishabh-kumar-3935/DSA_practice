@@ -29,4 +29,4 @@ int main(){
         cout<<stk.top()<<endl;
         stk.pop();
     }
-}
+} 

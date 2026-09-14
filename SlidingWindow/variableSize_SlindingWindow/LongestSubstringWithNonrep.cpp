@@ -23,7 +23,7 @@ int main(){
             i++;
         }
          j++;
-       }
+       } 
     }
     cout<<mx<<endl;
 }
